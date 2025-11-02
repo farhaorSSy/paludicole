@@ -1,0 +1,25 @@
+{
+    "name": "Erica Reynolds",
+    "age": 97,
+    "address": {
+        "street": "John Points",
+        "city": "Parksburgh",
+        "state": "Minnesota",
+        "zip": "81027"
+    },
+    "contact": {
+        "phone": "001-557-530-3515",
+        "servicePhone": "800363428"
+    },
+    "birthday": "1928-27-01",
+    "ip": "120.24.166.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Start get development provide matter lot moment. Garden partner important future story month believe born.",
+        "bio": "Its foot wide name compare another television. Share ten buy.\nRise society require argue suffer edge myself peace. Current citizen seven court kitchen not avoid any."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
