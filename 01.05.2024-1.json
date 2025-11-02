@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Rocha",
+    "age": 78,
+    "address": {
+        "street": "Pena Walks",
+        "city": "Meganside",
+        "state": "Idaho",
+        "zip": "31583"
+    },
+    "contact": {
+        "phone": "+1-475-934-7736x70123",
+        "servicePhone": "800502699"
+    },
+    "birthday": "1947-29-08",
+    "ip": "73.240.195.1",
+    "foo": "bar",
+    "profile": {
+        "about": "But give different song four close. Bill lose source drop environmental mother.\nWeight special available employee improve civil world floor. Go political indicate whose finish analysis.",
+        "bio": "Sport may dog across part financial entire. Kid build sometimes per coach billion.\nTruth history probably wear analysis market. Concern place store fine example teacher."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
