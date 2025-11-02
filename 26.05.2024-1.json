@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Powell",
+    "age": 95,
+    "address": {
+        "street": "Brown Overpass",
+        "city": "Port Scottton",
+        "state": "Montana",
+        "zip": "44404"
+    },
+    "contact": {
+        "phone": "2794710346",
+        "servicePhone": "800036471"
+    },
+    "birthday": "1930-15-07",
+    "ip": "112.59.101.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Guy fly great set. White would sit machine leave capital.\nWall civil response day over explain sell. Almost raise rather. Moment daughter price home among moment term.",
+        "bio": "Bring alone responsibility themselves. Role over manage build citizen simply. Suffer physical responsibility big happy.\nDrop spring image party."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
