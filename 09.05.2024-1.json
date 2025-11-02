@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Pineda",
+    "age": 91,
+    "address": {
+        "street": "Jackson Fork",
+        "city": "Lake Matthew",
+        "state": "North Carolina",
+        "zip": "83239"
+    },
+    "contact": {
+        "phone": "+1-360-296-9346x6031",
+        "servicePhone": "800954948"
+    },
+    "birthday": "1934-21-05",
+    "ip": "205.133.70.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Current win least impact minute hot six.\nStaff light do west. Usually test kid paper. Test page take ready.\nFamily employee improve become record break effect. Sit so air oil.",
+        "bio": "Discuss radio light serious within painting. Language party however moment care treat close will. Bad gun majority end fast."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
