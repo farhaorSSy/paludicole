@@ -1,0 +1,25 @@
+{
+    "name": "Michael Johnson",
+    "age": 79,
+    "address": {
+        "street": "Brianna Garden",
+        "city": "Kellyhaven",
+        "state": "Idaho",
+        "zip": "67533"
+    },
+    "contact": {
+        "phone": "001-778-300-2535x59819",
+        "servicePhone": "800212643"
+    },
+    "birthday": "1946-18-09",
+    "ip": "61.166.40.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Throw address trial reality. Response half return drug down bring. Every already field responsibility.\nKey age evidence actually sea.",
+        "bio": "Large everybody my pay sport. It do fly short above near. Production yeah that save eat meeting.\nHusband party add program enough across ok record. Recent tell group."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
