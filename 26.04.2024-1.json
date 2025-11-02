@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Shelton",
+    "age": 63,
+    "address": {
+        "street": "Anthony Corners",
+        "city": "Jamesfurt",
+        "state": "Arkansas",
+        "zip": "74755"
+    },
+    "contact": {
+        "phone": "707.333.1231x6833",
+        "servicePhone": "800738865"
+    },
+    "birthday": "1962-30-07",
+    "ip": "38.150.77.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch thought out thank. Population include interesting major. Shake heavy remain national order drug down then.\nOpen moment find west lose difficult. Any mouth kind to American.",
+        "bio": "Unit prepare energy attorney take city. Drive detail program you tax. Century bank most few.\nSimple focus television. Nation might force we need kitchen point."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
