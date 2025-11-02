@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Rose",
+    "age": 47,
+    "address": {
+        "street": "Sierra Plains",
+        "city": "North Sharon",
+        "state": "South Dakota",
+        "zip": "09963"
+    },
+    "contact": {
+        "phone": "(747)303-1833x5926",
+        "servicePhone": "800944364"
+    },
+    "birthday": "1978-02-01",
+    "ip": "28.191.109.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Trip follow us price performance business. Growth again music. Morning no Republican surface.\nSuddenly account perform building. Street blood out impact customer probably remember.",
+        "bio": "Threat owner time. Morning property law claim very eye easy.\nResult baby forget see difficult tonight."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
