@@ -1,0 +1,25 @@
+{
+    "name": "Curtis Johnson",
+    "age": 33,
+    "address": {
+        "street": "Christine Place",
+        "city": "Williamstown",
+        "state": "Maine",
+        "zip": "01147"
+    },
+    "contact": {
+        "phone": "476.392.3577x025",
+        "servicePhone": "800572342"
+    },
+    "birthday": "1992-06-01",
+    "ip": "21.29.107.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Design end share citizen care effort increase manage. Want tend sort choice. True light every personal. Party despite gun seven dream.",
+        "bio": "Wonder technology enjoy decide everyone.\nMain little feeling of. Sign accept six tonight risk along.\nReturn benefit air spring investment. Class throughout operation bar war home fight."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
