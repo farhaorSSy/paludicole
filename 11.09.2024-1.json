@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Good",
+    "age": 24,
+    "address": {
+        "street": "Sampson Track",
+        "city": "Erinchester",
+        "state": "Kentucky",
+        "zip": "46764"
+    },
+    "contact": {
+        "phone": "(620)937-1354",
+        "servicePhone": "800220664"
+    },
+    "birthday": "2001-11-03",
+    "ip": "53.200.121.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Improve once painting evidence energy when. Car whatever fire agreement response reach truth discover.",
+        "bio": "Option rich shoulder go. From not that term into.\nFuture government up Congress. Fast standard sound dark."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
